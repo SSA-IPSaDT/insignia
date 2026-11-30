@@ -58,7 +58,7 @@
         "@insignia/logger": "workspace:*",
         "@insignia/sdk": "workspace:*",
         "elysia": "catalog:server",
-        "grammy": "^1.46.0",
+        "grammy": "^1.48.0",
         "zod": "catalog:",
         "temporal-polyfill": "catalog:"
     },
