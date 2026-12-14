@@ -78,7 +78,7 @@
     },
     "dependencies": {
         "@insignia/contracts": "workspace:*",
-        "ky": "^2.2.0"
+        "ky": "^2.3.0"
     },
     "devDependencies": {
         "@insignia/tsconfig": "workspace:*",
